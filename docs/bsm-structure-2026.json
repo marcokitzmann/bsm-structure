@@ -8870,9 +8870,9 @@
               "name": "Fürth Pirates",
               "club": {
                 "id": 4,
-                "name": "Pirates",
+                "name": "Fürth Pirates",
                 "acronym": "FUR",
-                "short_name": "Fürth Pirates",
+                "short_name": "Baseballclub Fürth Pirates e.V.",
                 "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/004/thumb/FuerthPirates.jpg?1702023686"
               }
             },
@@ -12543,7 +12543,7 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-11-09T09:45:13.451564",
+    "generated_at": "2026-11-16T09:36:58.925499",
     "total_organizations": 10,
     "successful_organizations": 10,
     "failed_organizations": 0,
