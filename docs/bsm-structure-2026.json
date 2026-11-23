@@ -587,7 +587,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -1651,7 +1651,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -1717,7 +1717,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -1912,7 +1912,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -2068,7 +2068,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -2176,7 +2176,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -2629,7 +2629,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -2695,7 +2695,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -2899,7 +2899,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -3013,7 +3013,7 @@
                 "name": "Royals",
                 "acronym": "GAM",
                 "short_name": "Gammertingen Royals",
-                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/RoyalsLogoFinal.png?1709819032"
+                "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/404/thumb/Royalslogo.png?1794986158"
               }
             },
             {
@@ -8870,9 +8870,9 @@
               "name": "Fürth Pirates",
               "club": {
                 "id": 4,
-                "name": "Fürth Pirates",
+                "name": "Pirates",
                 "acronym": "FUR",
-                "short_name": "Baseballclub Fürth Pirates e.V.",
+                "short_name": "Fürth Pirates",
                 "logo_url": "https://bsm.baseball-softball.de/system/clubs/logos/000/000/004/thumb/FuerthPirates.jpg?1702023686"
               }
             },
@@ -12543,7 +12543,7 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-11-16T09:36:58.925499",
+    "generated_at": "2026-11-23T10:43:05.110359",
     "total_organizations": 10,
     "successful_organizations": 10,
     "failed_organizations": 0,
